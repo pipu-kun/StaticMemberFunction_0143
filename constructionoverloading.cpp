@@ -31,14 +31,14 @@ Mahasiswa::Mahasiswa(int nim, string nama){
 
 int main(){
     
-    Mahasiswa m2(12345);
-    Mahasiswa m3("Pascal");
-    Mahasiswa m4(67890, "Andi");
+    Mahasiswa m1(12345);
+    Mahasiswa m2("Pascal");
+    Mahasiswa m3(67890, "Andi");
 
     
+    cout << "Mahasiswa 1: " ; m1.display();
     cout << "Mahasiswa 2: " ; m2.display();
     cout << "Mahasiswa 3: " ; m3.display();
-    cout << "Mahasiswa 4: " ; m4.display();
 
     return 0;
 }
