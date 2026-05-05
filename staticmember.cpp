@@ -27,3 +27,9 @@ void Mahasiswa::printAll(){
     cout << endl;
 };
 
+int main(){
+    
+
+    return 0;
+}
+
