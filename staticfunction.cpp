@@ -8,7 +8,7 @@ class Mahasiswa{
     public:
         int id;
         string nama;
-        void swrtID();
+        void setID();
         void printAll();
 
         static void setNIm(int pnim){
@@ -17,5 +17,9 @@ class Mahasiswa{
 
         static int getNim(){
             return nim;
+        }
+
+        Mahasiswa(string pnama) :nama(pnama) {
+            setID();
         }
 };
