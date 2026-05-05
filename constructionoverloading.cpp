@@ -2,4 +2,9 @@
 #include <string>
 using namespace std;
 
-class Mahasiswa{};
+class Mahasiswa{
+    private:
+        int nim;
+        string nama;
+        
+};
