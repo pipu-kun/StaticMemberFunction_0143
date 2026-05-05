@@ -28,6 +28,11 @@ void Mahasiswa::printAll(){
 };
 
 int main(){
+    Mahasiswa mhs1("Budi");
+    Mahasiswa mhs2("Siti");
+    Mahasiswa mhs3("Andi");
+    Mahasiswa mhs4("Rusdi");
+
     
 
     return 0;
