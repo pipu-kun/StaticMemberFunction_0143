@@ -23,3 +23,32 @@ class Mahasiswa{
             setID();
         }
 };
+
+int Mahasiswa::nim = 0;
+
+void Mahasiswa::setID(){
+    id = ++nim;
+};
+
+void Mahasiswa::printAll(){
+    cout << "ID: " << id << endl;
+    cout << "Nama: " << nama << endl;
+    cout << endl;
+};
+
+int main(){
+    Mahasiswa mhs1("Budi");
+    Mahasiswa mhs2("Siti");
+    Mahasiswa::setNIm(9);
+    Mahasiswa mhs3("Andi");
+    Mahasiswa mhs4("Rusdi");
+
+    mhs1.printAll();
+    mhs2.printAll();
+    mhs3.printAll();
+    mhs4.printAll();
+
+    cout << "Akses dari luar object: " << Mahasiswa::getNim() << endl;
+
+    return 0;
+}
