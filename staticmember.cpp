@@ -33,7 +33,10 @@ int main(){
     Mahasiswa mhs3("Andi");
     Mahasiswa mhs4("Rusdi");
 
-    
+    mhs1.printAll();
+    mhs2.printAll();
+    mhs3.printAll();
+    mhs4.printAll();
 
     return 0;
 }
