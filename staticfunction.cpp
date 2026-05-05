@@ -10,4 +10,12 @@ class Mahasiswa{
         string nama;
         void swrtID();
         void printAll();
+
+        static void setNIm(int pnim){
+            nim = pnim;
+        }
+
+        static int getNim(){
+            return nim;
+        }
 };
