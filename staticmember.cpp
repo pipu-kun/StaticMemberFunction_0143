@@ -9,4 +9,8 @@ class Mahasiswa{
         string nama;
         void setID();
         void printAll();
+
+        Mahasiswa(string pnama) :nama(pnama) {
+            setID();
+        }
 };
